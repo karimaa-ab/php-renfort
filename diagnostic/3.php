@@ -6,7 +6,7 @@
     <title>3.php</title>
 </head>
 <body>
-    <form method="post">
+    <form method="post" action="">
         <input type="text" name="nom" placeholder="ur name">
         <button type="submit">Envoyer</button>
     </form>
